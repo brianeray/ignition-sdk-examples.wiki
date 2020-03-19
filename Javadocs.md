@@ -1,5 +1,6 @@
 Below is an archive of Ignition javadocs
 
+* [8.0.10](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.10/index.html)
 * [8.0.8](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.8/index.html)
 * [8.0.7](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.7/index.html)
 * [8.0.6](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.6/index.html)
