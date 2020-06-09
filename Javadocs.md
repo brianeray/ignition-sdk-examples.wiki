@@ -15,4 +15,4 @@ Below is an archive of Ignition javadocs
 
 ## Notable API Changes
 ### 8.0.13
-Expanded the use of SecurityContext for all tag read/write/subscription operations. 
+Expanded the use of [SecurityContext](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.13/com/inductiveautomation/ignition/common/tags/model/SecurityContext.html) for all tag read/write/subscription operations. 
