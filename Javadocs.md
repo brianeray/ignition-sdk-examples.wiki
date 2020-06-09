@@ -1,3 +1,5 @@
+
+## Javadoc Archive
 Below is an archive of Ignition javadocs
 
 * [8.0.13](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.13/index.html)
@@ -10,3 +12,7 @@ Below is an archive of Ignition javadocs
 * [8.0.5](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.5/index.html)
 * [8.0.1](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.1/index.html)
 * [8.0.0](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.0-beta/index.html)
+
+## Notable API Changes
+### 8.0.13
+Expanded the use of SecurityContext for all tag read/write/subscription operations. 
