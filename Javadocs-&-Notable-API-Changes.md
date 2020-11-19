@@ -2,8 +2,14 @@
 ## Javadoc Archive
 Below is an archive of Ignition javadocs
 
+### 8.1
+* [8.1.0](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.0/index.html)
+  * Ignition now provides the Kotlin runtime and stdlib in the designer scope; specifically, Kotlin 1.4.10
+
+### 8.0
 * [8.0.14](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.14/index.html)
 * [8.0.13](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.13/index.html)
+  * Expanded the use of [SecurityContext](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.13/com/inductiveautomation/ignition/common/tags/model/SecurityContext.html) for all tag read/write/subscription operations. 
 * [8.0.12](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.12/index.html)
 * [8.0.11](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.11/index.html)
 * [8.0.10](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.10/index.html)
@@ -13,7 +19,3 @@ Below is an archive of Ignition javadocs
 * [8.0.5](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.5/index.html)
 * [8.0.1](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.1/index.html)
 * [8.0.0](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.0-beta/index.html)
-
-## Notable API Changes
-### 8.0.13
-Expanded the use of [SecurityContext](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.13/com/inductiveautomation/ignition/common/tags/model/SecurityContext.html) for all tag read/write/subscription operations. 
