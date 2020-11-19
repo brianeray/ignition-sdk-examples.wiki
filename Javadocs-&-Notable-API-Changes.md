@@ -19,3 +19,4 @@ Below is an archive of Ignition javadocs
 * [8.0.5](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.5/index.html)
 * [8.0.1](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.1/index.html)
 * [8.0.0](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.0-beta/index.html)
+  * Java compatibility for all scopes locked to Java 11
