@@ -3,6 +3,13 @@
 Below is an archive of Ignition javadocs
 
 ### 8.1
+* [8.1.8](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.8/index.html)
+* [8.1.7](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.7/index.html)
+* [8.1.6](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.6/index.html)
+* [8.1.5](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.5/index.html)
+* [8.1.4](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.4/index.html)
+* [8.1.3](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.3/index.html)
+* [8.1.2](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.2/index.html)
 * [8.1.1](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.1/index.html)
 * [8.1.0](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.0/index.html)
   * Ignition now provides the Kotlin runtime and stdlib in the designer scope; specifically, Kotlin 1.4.10
