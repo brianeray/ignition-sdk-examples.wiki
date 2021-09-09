@@ -3,6 +3,7 @@
 Below is an archive of Ignition javadocs
 
 ### 8.1
+* [8.1.9](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.9/index.html)
 * [8.1.8](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.8/index.html)
 * [8.1.7](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.7/index.html)
 * [8.1.6](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.6/index.html)
