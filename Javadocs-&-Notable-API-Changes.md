@@ -2,42 +2,6 @@
 ## Javadoc Archive
 Below is an archive of Ignition javadocs.
 
-### 8.1
-* [8.1.35](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.35/index.html)
-* [8.1.32](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.32/index.html)
-* [8.1.31](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.31/index.html)
-* [8.1.30](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.30/index.html)
-* ~~8.1.29~~ [Pulled](https://forum.inductiveautomation.com/t/8-1-29-lts-pulled-8-1-30-emergency-release/76360)
-* [8.1.28](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.28/index.html)
-* [8.1.27](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.27/index.html)
-* [8.1.26](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.26/index.html)
-* [8.1.25](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.25/index.html)
-* [8.1.24](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.24/index.html)
-* [8.1.23](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.23/index.html)
-* [8.1.22](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.22/index.html)
-* [8.1.21](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.21/index.html)
-* [8.1.20](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.20/index.html)
-* [8.1.19](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.19/index.html)
-* [8.1.18](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.18/index.html)
-* [8.1.17](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.17/index.html)
-* [8.1.16](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.16/index.html)
-* [8.1.15](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.15/index.html)
-* [8.1.14](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.14/index.html)
-* [8.1.13](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.13/index.html)
-* [8.1.12](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.12/index.html)
-* [8.1.11](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.11/index.html)
-* [8.1.10](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.10/index.html)
-* [8.1.9](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.9/index.html)
-* [8.1.8](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.8/index.html)
-* [8.1.7](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.7/index.html)
-* [8.1.6](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.6/index.html)
-* [8.1.5](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.5/index.html)
-* [8.1.4](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.4/index.html)
-* [8.1.3](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.3/index.html)
-* [8.1.2](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.2/index.html)
-* [8.1.1](https://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.1/index.html)
-* [8.1.0](http://files.inductiveautomation.com/sdk/javadoc/ignition81/8.1.0/index.html)
-  * Ignition now provides the Kotlin runtime and stdlib in the designer scope; specifically, Kotlin 1.4.10
 
 ### 8.0
 * [8.0.14](http://files.inductiveautomation.com/sdk/javadoc/ignition80/8.0.14/index.html)
